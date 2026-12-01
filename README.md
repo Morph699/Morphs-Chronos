@@ -1,3 +1,4 @@
+<img width="1664" height="2496" alt="image" src="https://github.com/user-attachments/assets/2333a3d0-ca5c-48d4-b0cd-e85b052d822f" />
 
 **Morphs Chronos — Tactical Interval Timer, Habit Matrix, Puzzle Alarm & Lap Stopwatch**
 
